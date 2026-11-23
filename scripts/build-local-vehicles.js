@@ -324,6 +324,9 @@ const slugToFolderMapping = {
   'porsche-cayman-s-981-2016': 'Porsche Cayman S 981 2016',
   'audi-a6-2018-luxury': 'Audi A6 2018',
   'suzuki-swift-glx-2022': 'Suzuki Swift 2022',
+  'nissan-x-trail-2016-7-pasajeros': 'Nissan X-trail 2016',
+  'chevrolet-silverado-high-country-2022': 'Chevrolet Silverado 2022',
+  'nissan-np300-2020': 'Nissan NP300 2020',
 };
 
 // Override manual de precios y estados para asegurar consistencia con la visual del cliente
@@ -539,6 +542,9 @@ const folderToSlugMapping = {
   'Porsche Cayman S 981 2016': 'porsche-cayman-s-981-2016',
   'Audi A6 2018': 'audi-a6-2018-luxury',
   'Suzuki Swift 2022': 'suzuki-swift-glx-2022',
+  'Nissan X-trail 2016': 'nissan-x-trail-2016-7-pasajeros',
+  'Chevrolet Silverado 2022': 'chevrolet-silverado-high-country-2022',
+  'Nissan NP300 2020': 'nissan-np300-2020',
 };
 
 async function getVehicleImages(slug) {
@@ -1465,6 +1471,99 @@ Una verdadera oportunidad para los amantes de Porsche que buscan potencia, exclu
 💰 CONSULTE POR FINANCIAMIENTO AUTOMOTRIZ
 
 🚗 RECIBO VEHÍCULO DE MENOR VALOR EN PARTE DE PAGO`, airConditioning: true, airbags: 'Múltiples', audioSystem: true },
+      { slug: 'nissan-x-trail-2016-7-pasajeros', brand: 'Nissan', model: 'X-Trail', year: 2016, version: '2.5', transmission: 'Automática', fuel: 'Bencina', kilometers: 148000, price: 8800000, owners: 1, state: 'En venta', region: 'Las Condes', description: `🚙 Nissan X-Trail 2016 – 2.5 Bencinera Automática
+
+📍 Las Condes
+⏱️ 148.000 km
+⛽ Bencinera
+👤 Único dueño
+
+✨ Excelente estado de conservación
+✨ Mantenciones al día
+
+✅ Motor 2.5 bencinero
+✅ Transmisión automática CVT
+✅ Único dueño
+✅ Jamás chocada
+✅ Todas sus mantenciones realizadas
+✅ Tres corridas de asientos
+✅ Capacidad para 7 pasajeros
+✅ Volante multifunción
+✅ Control de velocidad crucero
+✅ Aire acondicionado
+✅ Amplio espacio interior y maletero
+✅ Sistemas de seguridad ABS y control de estabilidad
+
+🧾 SUV en excelente estado, único dueño, jamás chocada y con todas sus mantenciones realizadas. Muy bien cuidada y lista para disfrutar.
+
+🚙 Una excelente alternativa familiar, que destaca por su comodidad, espacio interior y confiabilidad.
+
+📲 Escríbeme por mensaje o WhatsApp para coordinar visita o solicitar más fotos.
+
+💰 CONSULTE POR FINANCIAMIENTO AUTOMOTRIZ
+🚗 RECIBO VEHÍCULO DE MENOR VALOR EN PARTE DE PAGO`, abs: true, esp: true, airbags: 'Múltiples', airConditioning: true, cruiseControl: true, audioSystem: true },
+      { slug: 'chevrolet-silverado-high-country-2022', brand: 'Chevrolet', model: 'Silverado', year: 2022, version: 'High Country', transmission: 'Automática', fuel: 'Diésel', kilometers: 95000, price: 38790000, owners: 1, state: 'En venta', region: 'Las Condes', description: `🚙 Chevrolet Silverado 2022 – High Country 3.0 Duramax Diésel 4x4 Automática
+
+FACTURABLE!!
+
+📍 Las Condes
+⏱️ 95.000 km
+⛽ Diésel
+👤 Único dueño
+🔧 Todas las mantenciones realizadas en concesionario
+
+✨ Versión High Country – Tope de línea
+✨ Pick-up de lujo, máximo equipamiento
+
+✅ Motor 3.0 Duramax turbodiésel de 6 cilindros
+✅ Potencia de 277 HP
+✅ Transmisión automática
+✅ Tracción 4x4 con reductora
+✅ Asientos de cuero eléctricos con memoria
+✅ Asientos delanteros calefaccionados y ventilados
+✅ Sistema de audio premium BOSE
+✅ Sunroof eléctrico
+✅ Cámara 360° y sensores de estacionamiento
+✅ Pantalla multimedia con Apple CarPlay y Android Auto
+✅ Head-Up Display
+✅ Climatizador automático
+✅ Pisaderas laterales eléctricas retráctiles
+✅ Volante multifunción con control crucero
+
+🧾 Camioneta único dueño, con 95.000 km y todas sus mantenciones realizadas en concesionario. Una unidad de alta gama, muy equipada y con el respaldo de su historial de mantenimiento.
+
+🚙 Chevrolet Silverado High Country: potencia, lujo y tecnología en una de las pick-ups más completas del mercado.
+
+📲 Escríbeme por mensaje o WhatsApp para coordinar visita o solicitar más fotos.
+
+💰 CONSULTE POR FINANCIAMIENTO AUTOMOTRIZ
+🚗 RECIBO VEHÍCULO DE MENOR VALOR EN PARTE DE PAGO
+Precio: $38.790.000 + IVA`, abs: true, esp: true, airbags: 'Múltiples', airConditioning: true, cruiseControl: true, audioSystem: true, electricMirrors: true, rearCamera: true, parkingSensors: true, alloyWheels: true, sunroof: true },
+      { slug: 'nissan-np300-2020', brand: 'Nissan', model: 'NP300', year: 2020, transmission: 'Manual', fuel: 'Diésel', kilometers: 110000, price: 11200000, state: 'En venta', region: 'Las Condes', description: `🚙 Nissan NP300 2020 – Diésel Mecánica
+
+📍 Las Condes
+⏱️ 110.000 km
+⛽ Diésel
+
+✨ Pick-up versátil y muy funcional
+✨ Ideal para trabajo y uso personal
+
+✅ Motor diésel
+✅ Transmisión mecánica de 6 velocidades
+✅ Excelente capacidad de carga
+✅ Chasis reforzado tipo escalera
+✅ Suspensión trasera MultiLink
+✅ Diseño robusto y resistente
+✅ Gran espacio de carga
+✅ Ideal para trabajo y emprendimientos
+
+🧾 Nissan NP300, una camioneta reconocida por su robustez, capacidad de trabajo y versatilidad. Con 110.000 km, una excelente alternativa para quienes buscan una pick-up funcional y confiable.
+
+🚙 Una camioneta preparada para el trabajo y para acompañarte en el día a día.
+
+📲 Escríbeme por mensaje o WhatsApp para coordinar visita o solicitar más fotos.
+
+🚗 RECIBO VEHÍCULO DE MENOR VALOR EN PARTE DE PAGO` },
     ];
 
     for (const cv of chatVehicles) {

@@ -2857,5 +2857,282 @@
     ],
     "image": "/autos/Porsche Cayman S 981 2016/01_lateral.webp",
     "id": 61
+  },
+  {
+    "slug": "nissan-x-trail-2016-7-pasajeros",
+    "brand": "Nissan",
+    "model": "X-Trail",
+    "year": 2016,
+    "version": "2.5",
+    "transmission": "Automática",
+    "fuel": "Bencina",
+    "kilometers": 148000,
+    "price": 8800000,
+    "owners": 1,
+    "state": "En venta",
+    "region": "Las Condes",
+    "description": "🚙 Nissan X-Trail 2016 – 2.5 Bencinera Automática\n\n📍 Las Condes\n⏱️ 148.000 km\n⛽ Bencinera\n👤 Único dueño\n\n✨ Excelente estado de conservación\n✨ Mantenciones al día\n\n✅ Motor 2.5 bencinero\n✅ Transmisión automática CVT\n✅ Único dueño\n✅ Jamás chocada\n✅ Todas sus mantenciones realizadas\n✅ Tres corridas de asientos\n✅ Capacidad para 7 pasajeros\n✅ Volante multifunción\n✅ Control de velocidad crucero\n✅ Aire acondicionado\n✅ Amplio espacio interior y maletero\n✅ Sistemas de seguridad ABS y control de estabilidad\n\n🧾 SUV en excelente estado, único dueño, jamás chocada y con todas sus mantenciones realizadas. Muy bien cuidada y lista para disfrutar.\n\n🚙 Una excelente alternativa familiar, que destaca por su comodidad, espacio interior y confiabilidad.\n\n📲 Escríbeme por mensaje o WhatsApp para coordinar visita o solicitar más fotos.\n\n💰 CONSULTE POR FINANCIAMIENTO AUTOMOTRIZ\n🚗 RECIBO VEHÍCULO DE MENOR VALOR EN PARTE DE PAGO",
+    "abs": true,
+    "esp": true,
+    "airbags": "Múltiples",
+    "airConditioning": true,
+    "cruiseControl": true,
+    "audioSystem": true,
+    "images": [
+      {
+        "url": "/autos/Nissan X-trail 2016/01_lateral.webp",
+        "alt": "lateral",
+        "isPrimary": true
+      },
+      {
+        "url": "/autos/Nissan X-trail 2016/file_000000000664820e862ae81814b75d07.webp",
+        "alt": "file_000000000664820e862ae81814b75d07",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Nissan X-trail 2016/file_000000005500820ebc4b0bf14c1bbdeb.webp",
+        "alt": "file_000000005500820ebc4b0bf14c1bbdeb",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Nissan X-trail 2016/file_000000006dd0820e944d72db7388616f.webp",
+        "alt": "file_000000006dd0820e944d72db7388616f",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Nissan X-trail 2016/file_000000006fcc820e81575cc2e8d890e1.webp",
+        "alt": "file_000000006fcc820e81575cc2e8d890e1",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Nissan X-trail 2016/file_000000007a5c820e89cc512b6bb382ef.webp",
+        "alt": "file_000000007a5c820e89cc512b6bb382ef",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Nissan X-trail 2016/file_0000000083f0820e93c1d9a6281215f4.webp",
+        "alt": "file_0000000083f0820e93c1d9a6281215f4",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Nissan X-trail 2016/file_000000009bb8820e80308aa6dc9d0137.webp",
+        "alt": "file_000000009bb8820e80308aa6dc9d0137",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Nissan X-trail 2016/file_00000000b61c820e88196c764a11e34f.webp",
+        "alt": "file_00000000b61c820e88196c764a11e34f",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Nissan X-trail 2016/file_00000000c014820e8242a8387ff3333e.webp",
+        "alt": "file_00000000c014820e8242a8387ff3333e",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Nissan X-trail 2016/file_00000000ca7c820e9058f479957b761f.webp",
+        "alt": "file_00000000ca7c820e9058f479957b761f",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Nissan X-trail 2016/file_00000000cb34820eafec6bb77269ff64.webp",
+        "alt": "file_00000000cb34820eafec6bb77269ff64",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Nissan X-trail 2016/file_00000000fb30820e88dcfd0648c970e6.webp",
+        "alt": "file_00000000fb30820e88dcfd0648c970e6",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Nissan X-trail 2016/file_00000000ff2c820e968bb6c4c6a6884f.webp",
+        "alt": "file_00000000ff2c820e968bb6c4c6a6884f",
+        "isPrimary": false
+      }
+    ],
+    "image": "/autos/Nissan X-trail 2016/01_lateral.webp",
+    "id": 62
+  },
+  {
+    "slug": "chevrolet-silverado-high-country-2022",
+    "brand": "Chevrolet",
+    "model": "Silverado",
+    "year": 2022,
+    "version": "High Country",
+    "transmission": "Automática",
+    "fuel": "Diésel",
+    "kilometers": 95000,
+    "price": 38790000,
+    "owners": 1,
+    "state": "En venta",
+    "region": "Las Condes",
+    "description": "🚙 Chevrolet Silverado 2022 – High Country 3.0 Duramax Diésel 4x4 Automática\n\nFACTURABLE!!\n\n📍 Las Condes\n⏱️ 95.000 km\n⛽ Diésel\n👤 Único dueño\n🔧 Todas las mantenciones realizadas en concesionario\n\n✨ Versión High Country – Tope de línea\n✨ Pick-up de lujo, máximo equipamiento\n\n✅ Motor 3.0 Duramax turbodiésel de 6 cilindros\n✅ Potencia de 277 HP\n✅ Transmisión automática\n✅ Tracción 4x4 con reductora\n✅ Asientos de cuero eléctricos con memoria\n✅ Asientos delanteros calefaccionados y ventilados\n✅ Sistema de audio premium BOSE\n✅ Sunroof eléctrico\n✅ Cámara 360° y sensores de estacionamiento\n✅ Pantalla multimedia con Apple CarPlay y Android Auto\n✅ Head-Up Display\n✅ Climatizador automático\n✅ Pisaderas laterales eléctricas retráctiles\n✅ Volante multifunción con control crucero\n\n🧾 Camioneta único dueño, con 95.000 km y todas sus mantenciones realizadas en concesionario. Una unidad de alta gama, muy equipada y con el respaldo de su historial de mantenimiento.\n\n🚙 Chevrolet Silverado High Country: potencia, lujo y tecnología en una de las pick-ups más completas del mercado.\n\n📲 Escríbeme por mensaje o WhatsApp para coordinar visita o solicitar más fotos.\n\n💰 CONSULTE POR FINANCIAMIENTO AUTOMOTRIZ\n🚗 RECIBO VEHÍCULO DE MENOR VALOR EN PARTE DE PAGO\nPrecio: $38.790.000 + IVA",
+    "abs": true,
+    "esp": true,
+    "airbags": "Múltiples",
+    "airConditioning": true,
+    "cruiseControl": true,
+    "audioSystem": true,
+    "electricMirrors": true,
+    "rearCamera": true,
+    "parkingSensors": true,
+    "alloyWheels": true,
+    "sunroof": true,
+    "images": [
+      {
+        "url": "/autos/Chevrolet Silverado 2022/01_lateral.webp",
+        "alt": "lateral",
+        "isPrimary": true
+      },
+      {
+        "url": "/autos/Chevrolet Silverado 2022/file_000000000ce4820eaa444cd7e597aa33.webp",
+        "alt": "file_000000000ce4820eaa444cd7e597aa33",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Chevrolet Silverado 2022/file_0000000012a0820e92ac0a25d389aa2f.webp",
+        "alt": "file_0000000012a0820e92ac0a25d389aa2f",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Chevrolet Silverado 2022/file_000000002090820e9e3632142998bacb.webp",
+        "alt": "file_000000002090820e9e3632142998bacb",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Chevrolet Silverado 2022/file_000000003a20820e835e231318db197b.webp",
+        "alt": "file_000000003a20820e835e231318db197b",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Chevrolet Silverado 2022/file_00000000663c820e8aedc1228816f150.webp",
+        "alt": "file_00000000663c820e8aedc1228816f150",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Chevrolet Silverado 2022/file_000000006c5c820eb1524db876f4519a.webp",
+        "alt": "file_000000006c5c820eb1524db876f4519a",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Chevrolet Silverado 2022/file_000000006d2c820ebd3fa77bd99c862d.webp",
+        "alt": "file_000000006d2c820ebd3fa77bd99c862d",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Chevrolet Silverado 2022/file_0000000085f4820ea76fdfd2b675b5c4.webp",
+        "alt": "file_0000000085f4820ea76fdfd2b675b5c4",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Chevrolet Silverado 2022/file_000000008690820ea5c6672791a55fad.webp",
+        "alt": "file_000000008690820ea5c6672791a55fad",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Chevrolet Silverado 2022/file_0000000093ac820e8856bb6db3d50b4f.webp",
+        "alt": "file_0000000093ac820e8856bb6db3d50b4f",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Chevrolet Silverado 2022/file_000000009864820e8afe696c09faa392.webp",
+        "alt": "file_000000009864820e8afe696c09faa392",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Chevrolet Silverado 2022/file_00000000b648820e8e87561d45615383.webp",
+        "alt": "file_00000000b648820e8e87561d45615383",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Chevrolet Silverado 2022/file_00000000c0b0820e9d58f08c36a2291d.webp",
+        "alt": "file_00000000c0b0820e9d58f08c36a2291d",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Chevrolet Silverado 2022/file_00000000df04820eab1fdb2e32602af7.webp",
+        "alt": "file_00000000df04820eab1fdb2e32602af7",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Chevrolet Silverado 2022/file_00000000ea70820eaa74148ef563e62e.webp",
+        "alt": "file_00000000ea70820eaa74148ef563e62e",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Chevrolet Silverado 2022/file_00000000f680820e9e394ff7610f7c26.webp",
+        "alt": "file_00000000f680820e9e394ff7610f7c26",
+        "isPrimary": false
+      }
+    ],
+    "image": "/autos/Chevrolet Silverado 2022/01_lateral.webp",
+    "id": 63
+  },
+  {
+    "slug": "nissan-np300-2020",
+    "brand": "Nissan",
+    "model": "NP300",
+    "year": 2020,
+    "transmission": "Manual",
+    "fuel": "Diésel",
+    "kilometers": 110000,
+    "price": 11200000,
+    "state": "En venta",
+    "region": "Las Condes",
+    "description": "🚙 Nissan NP300 2020 – Diésel Mecánica\n\n📍 Las Condes\n⏱️ 110.000 km\n⛽ Diésel\n\n✨ Pick-up versátil y muy funcional\n✨ Ideal para trabajo y uso personal\n\n✅ Motor diésel\n✅ Transmisión mecánica de 6 velocidades\n✅ Excelente capacidad de carga\n✅ Chasis reforzado tipo escalera\n✅ Suspensión trasera MultiLink\n✅ Diseño robusto y resistente\n✅ Gran espacio de carga\n✅ Ideal para trabajo y emprendimientos\n\n🧾 Nissan NP300, una camioneta reconocida por su robustez, capacidad de trabajo y versatilidad. Con 110.000 km, una excelente alternativa para quienes buscan una pick-up funcional y confiable.\n\n🚙 Una camioneta preparada para el trabajo y para acompañarte en el día a día.\n\n📲 Escríbeme por mensaje o WhatsApp para coordinar visita o solicitar más fotos.\n\n🚗 RECIBO VEHÍCULO DE MENOR VALOR EN PARTE DE PAGO",
+    "images": [
+      {
+        "url": "/autos/Nissan NP300 2020/01_lateral.webp",
+        "alt": "lateral",
+        "isPrimary": true
+      },
+      {
+        "url": "/autos/Nissan NP300 2020/file_000000001190820e8ab58aedaeb5dbb2.webp",
+        "alt": "file_000000001190820e8ab58aedaeb5dbb2",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Nissan NP300 2020/file_000000003564820ea6793a52892f0359.webp",
+        "alt": "file_000000003564820ea6793a52892f0359",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Nissan NP300 2020/file_000000004130820e856203b5e7c55e23.webp",
+        "alt": "file_000000004130820e856203b5e7c55e23",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Nissan NP300 2020/file_000000009324820ebdb5dc9e0f39e7cc.webp",
+        "alt": "file_000000009324820ebdb5dc9e0f39e7cc",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Nissan NP300 2020/file_0000000098a0820eaead82fa7b42afce.webp",
+        "alt": "file_0000000098a0820eaead82fa7b42afce",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Nissan NP300 2020/file_000000009f9c820e9c7658cda9214e95.webp",
+        "alt": "file_000000009f9c820e9c7658cda9214e95",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Nissan NP300 2020/file_00000000c384820e811b0def5d98500b.webp",
+        "alt": "file_00000000c384820e811b0def5d98500b",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Nissan NP300 2020/file_00000000dd48820e9340afba2fe7eec1.webp",
+        "alt": "file_00000000dd48820e9340afba2fe7eec1",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Nissan NP300 2020/file_00000000df74820ea704109cac58f310.webp",
+        "alt": "file_00000000df74820ea704109cac58f310",
+        "isPrimary": false
+      }
+    ],
+    "image": "/autos/Nissan NP300 2020/01_lateral.webp",
+    "id": 64
   }
 ]
