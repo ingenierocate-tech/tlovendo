@@ -327,6 +327,9 @@ const slugToFolderMapping = {
   'nissan-x-trail-2016-7-pasajeros': 'Nissan X-trail 2016',
   'chevrolet-silverado-high-country-2022': 'Chevrolet Silverado 2022',
   'nissan-np300-2020': 'Nissan NP300 2020',
+  'peugeot-3008-diesel-2022': 'Peugeot 3008 Diesel 2022',
+  'hyundai-creta-2017': 'Hyundai Creta 2017',
+  'ssangyong-actyon-sport-2016-automatica': 'Sangyong Sport 2016',
 };
 
 // Override manual de precios y estados para asegurar consistencia con la visual del cliente
@@ -545,6 +548,9 @@ const folderToSlugMapping = {
   'Nissan X-trail 2016': 'nissan-x-trail-2016-7-pasajeros',
   'Chevrolet Silverado 2022': 'chevrolet-silverado-high-country-2022',
   'Nissan NP300 2020': 'nissan-np300-2020',
+  'Peugeot 3008 Diesel 2022': 'peugeot-3008-diesel-2022',
+  'Hyundai Creta 2017': 'hyundai-creta-2017',
+  'Sangyong Sport 2016': 'ssangyong-actyon-sport-2016-automatica',
 };
 
 async function getVehicleImages(slug) {
@@ -1564,6 +1570,87 @@ Precio: $38.790.000 + IVA`, abs: true, esp: true, airbags: 'Múltiples', airCond
 📲 Escríbeme por mensaje o WhatsApp para coordinar visita o solicitar más fotos.
 
 🚗 RECIBO VEHÍCULO DE MENOR VALOR EN PARTE DE PAGO` },
+      { slug: 'peugeot-3008-diesel-2022', brand: 'Peugeot', model: '3008', year: 2022, version: '1.5 Diésel', transmission: 'Manual', fuel: 'Diésel', kilometers: 103000, price: 13990000, state: 'En venta', region: 'Las Condes', description: `🚙 Peugeot 3008 – 1.5 Diésel Mecánico
+📍 Las Condes
+⏱️ 103.000 km
+⛽ Diésel
+✨ SUV moderna, elegante y muy equipada
+✨ Excelente estado de conservación
+
+✅ Motor 1.5 turbodiésel
+✅ Transmisión mecánica
+✅ Muy bien cuidado
+✅ Excelente rendimiento de combustible
+✅ Pantalla multimedia
+✅ Apple CarPlay / Android Auto
+✅ Volante multifunción
+✅ Climatizador
+✅ Sensores de estacionamiento
+✅ Amplio espacio interior y maletero
+✅ Diseño moderno y sofisticado
+
+🧾 Vehículo muy bien cuidado, con 103.000 km. SUV que destaca por su comodidad, tecnología, diseño y excelente eficiencia de combustible.
+
+🚙 Una excelente alternativa para quienes buscan elegancia, economía y confort en un solo vehículo.
+
+📲 Escríbeme por mensaje o WhatsApp para coordinar visita o solicitar más fotos.
+
+💰 CONSULTE POR FINANCIAMIENTO AUTOMOTRIZ
+🚗 RECIBO VEHÍCULO DE MENOR VALOR EN PARTE DE PAGO`, airConditioning: true, parkingSensors: true, audioSystem: true },
+      { slug: 'hyundai-creta-2017', brand: 'Hyundai', model: 'Creta', year: 2017, transmission: 'Manual', fuel: 'Bencina', kilometers: 110000, price: 9850000, state: 'En venta', region: 'Las Condes', description: `🚙 Hyundai Creta 2017 – Bencinera Mecánica
+📍 Las Condes
+⏱️ 110.000 km
+⛽ Bencinera
+
+✨ SUV cómoda, moderna y versátil
+✨ Excelente alternativa familiar
+
+✅ Motor bencinero
+✅ Transmisión mecánica
+✅ Neumáticos nuevos
+✅ Diseño moderno y atractivo
+✅ Amplio espacio interior
+✅ Cómoda para viajes y uso diario
+✅ Excelente altura y posición de manejo
+✅ Maletero de buena capacidad
+✅ Bajo costo de mantenimiento
+
+🧾 SUV en excelente estado, con 110.000 km y neumáticos nuevos. Una alternativa práctica y versátil, ideal para la ciudad y viajes familiares.
+
+🚙 Hyundai Creta, comodidad, espacio y eficiencia en un solo vehículo.
+
+📲 Escríbeme por mensaje o WhatsApp para coordinar visita o solicitar más fotos.
+
+💰 CONSULTE POR FINANCIAMIENTO AUTOMOTRIZ
+🚗 RECIBO VEHÍCULO DE MENOR VALOR EN PARTE DE PAGO` },
+      { slug: 'ssangyong-actyon-sport-2016-automatica', brand: 'SsangYong', model: 'Actyon Sport', year: 2016, version: '2.0 Diésel Full', transmission: 'Automática', fuel: 'Diésel', kilometers: 248000, price: 7990000, state: 'En venta', region: 'Las Condes', description: `🚙 SsangYong Actyon Sport 2016 – 2.0 Diésel Automática TOP DE LÍNEA
+
+📍 Las Condes
+⏱️ 248.000 km
+⛽ Diésel
+
+✨ Versión tope de línea – Full equipo
+✨ Excelente funcionamiento
+
+✅ Motor 2.0 turbodiésel
+✅ Transmisión automática
+✅ Techo eléctrico
+✅ Versión tope de línea
+✅ Todas las mantenciones al día
+✅ Funcionamiento perfecto
+✅ Todos sus sistemas funcionan correctamente
+✅ Detalles estéticos propios del uso
+✅ Excelente capacidad de carga
+✅ Ideal para trabajo y uso diario
+
+🧾 Camioneta en muy buen estado de funcionamiento, con todas sus mantenciones al día. Presenta detalles estéticos propios del uso, pero mecánicamente funciona todo perfecto.
+
+🚙 Una excelente alternativa para quienes buscan una pick-up automática, full equipo y lista para trabajar.
+
+📲 Escríbeme por mensaje o WhatsApp para coordinar visita o solicitar más fotos.
+
+💰 CONSULTE POR FINANCIAMIENTO AUTOMOTRIZ
+🚗 RECIBO VEHÍCULO DE MENOR VALOR EN PARTE DE PAGO`, sunroof: true },
     ];
 
     for (const cv of chatVehicles) {

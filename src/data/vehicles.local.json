@@ -3134,5 +3134,272 @@
     ],
     "image": "/autos/Nissan NP300 2020/01_lateral.webp",
     "id": 64
+  },
+  {
+    "slug": "peugeot-3008-diesel-2022",
+    "brand": "Peugeot",
+    "model": "3008",
+    "year": 2022,
+    "version": "1.5 Diésel",
+    "transmission": "Manual",
+    "fuel": "Diésel",
+    "kilometers": 103000,
+    "price": 13990000,
+    "state": "En venta",
+    "region": "Las Condes",
+    "description": "🚙 Peugeot 3008 – 1.5 Diésel Mecánico\n📍 Las Condes\n⏱️ 103.000 km\n⛽ Diésel\n✨ SUV moderna, elegante y muy equipada\n✨ Excelente estado de conservación\n\n✅ Motor 1.5 turbodiésel\n✅ Transmisión mecánica\n✅ Muy bien cuidado\n✅ Excelente rendimiento de combustible\n✅ Pantalla multimedia\n✅ Apple CarPlay / Android Auto\n✅ Volante multifunción\n✅ Climatizador\n✅ Sensores de estacionamiento\n✅ Amplio espacio interior y maletero\n✅ Diseño moderno y sofisticado\n\n🧾 Vehículo muy bien cuidado, con 103.000 km. SUV que destaca por su comodidad, tecnología, diseño y excelente eficiencia de combustible.\n\n🚙 Una excelente alternativa para quienes buscan elegancia, economía y confort en un solo vehículo.\n\n📲 Escríbeme por mensaje o WhatsApp para coordinar visita o solicitar más fotos.\n\n💰 CONSULTE POR FINANCIAMIENTO AUTOMOTRIZ\n🚗 RECIBO VEHÍCULO DE MENOR VALOR EN PARTE DE PAGO",
+    "airConditioning": true,
+    "parkingSensors": true,
+    "audioSystem": true,
+    "images": [
+      {
+        "url": "/autos/Peugeot 3008 Diesel 2022/01_lateral.webp",
+        "alt": "lateral",
+        "isPrimary": true
+      },
+      {
+        "url": "/autos/Peugeot 3008 Diesel 2022/file_000000003cbc820eb1dc572ae1794696.webp",
+        "alt": "file_000000003cbc820eb1dc572ae1794696",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Peugeot 3008 Diesel 2022/file_000000003cf4820e8500e778a456290c.webp",
+        "alt": "file_000000003cf4820e8500e778a456290c",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Peugeot 3008 Diesel 2022/file_0000000046e4820e8cd17011110e9e2e.webp",
+        "alt": "file_0000000046e4820e8cd17011110e9e2e",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Peugeot 3008 Diesel 2022/file_000000007a24820eba5d10e2f863e75c.webp",
+        "alt": "file_000000007a24820eba5d10e2f863e75c",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Peugeot 3008 Diesel 2022/file_000000007fc8820ea670352c5201e5f1.webp",
+        "alt": "file_000000007fc8820ea670352c5201e5f1",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Peugeot 3008 Diesel 2022/file_0000000088ac820ea14f07bc78d67851.webp",
+        "alt": "file_0000000088ac820ea14f07bc78d67851",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Peugeot 3008 Diesel 2022/file_000000009e28820ea3371f92535aba5a.webp",
+        "alt": "file_000000009e28820ea3371f92535aba5a",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Peugeot 3008 Diesel 2022/file_00000000a23c820e84980289fe3943c4.webp",
+        "alt": "file_00000000a23c820e84980289fe3943c4",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Peugeot 3008 Diesel 2022/file_00000000c1a0820e9fed32dcf1072507.webp",
+        "alt": "file_00000000c1a0820e9fed32dcf1072507",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Peugeot 3008 Diesel 2022/file_00000000dd40820eb4f789b09c679264.webp",
+        "alt": "file_00000000dd40820eb4f789b09c679264",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Peugeot 3008 Diesel 2022/file_00000000e7c0820ea59d94533ba82ced.webp",
+        "alt": "file_00000000e7c0820ea59d94533ba82ced",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Peugeot 3008 Diesel 2022/file_00000000e9b8820ebf436a585413d5ec.webp",
+        "alt": "file_00000000e9b8820ebf436a585413d5ec",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Peugeot 3008 Diesel 2022/file_00000000fb20820e95b8e709f192d851.webp",
+        "alt": "file_00000000fb20820e95b8e709f192d851",
+        "isPrimary": false
+      }
+    ],
+    "image": "/autos/Peugeot 3008 Diesel 2022/01_lateral.webp",
+    "id": 65
+  },
+  {
+    "slug": "hyundai-creta-2017",
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2017,
+    "transmission": "Manual",
+    "fuel": "Bencina",
+    "kilometers": 110000,
+    "price": 9850000,
+    "state": "En venta",
+    "region": "Las Condes",
+    "description": "🚙 Hyundai Creta 2017 – Bencinera Mecánica\n📍 Las Condes\n⏱️ 110.000 km\n⛽ Bencinera\n\n✨ SUV cómoda, moderna y versátil\n✨ Excelente alternativa familiar\n\n✅ Motor bencinero\n✅ Transmisión mecánica\n✅ Neumáticos nuevos\n✅ Diseño moderno y atractivo\n✅ Amplio espacio interior\n✅ Cómoda para viajes y uso diario\n✅ Excelente altura y posición de manejo\n✅ Maletero de buena capacidad\n✅ Bajo costo de mantenimiento\n\n🧾 SUV en excelente estado, con 110.000 km y neumáticos nuevos. Una alternativa práctica y versátil, ideal para la ciudad y viajes familiares.\n\n🚙 Hyundai Creta, comodidad, espacio y eficiencia en un solo vehículo.\n\n📲 Escríbeme por mensaje o WhatsApp para coordinar visita o solicitar más fotos.\n\n💰 CONSULTE POR FINANCIAMIENTO AUTOMOTRIZ\n🚗 RECIBO VEHÍCULO DE MENOR VALOR EN PARTE DE PAGO",
+    "images": [
+      {
+        "url": "/autos/Hyundai Creta 2017/01_lateral.webp",
+        "alt": "lateral",
+        "isPrimary": true
+      },
+      {
+        "url": "/autos/Hyundai Creta 2017/file_00000000239c820e91f08be73862751f.webp",
+        "alt": "file_00000000239c820e91f08be73862751f",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Hyundai Creta 2017/file_000000002fd8820e8933ffb092a8413e.webp",
+        "alt": "file_000000002fd8820e8933ffb092a8413e",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Hyundai Creta 2017/file_0000000030d8820eb6ad3c8829e3479f.webp",
+        "alt": "file_0000000030d8820eb6ad3c8829e3479f",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Hyundai Creta 2017/file_000000006304820ead605fac88da7073.webp",
+        "alt": "file_000000006304820ead605fac88da7073",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Hyundai Creta 2017/file_000000006fd8820e896d41ed154be2a1.webp",
+        "alt": "file_000000006fd8820e896d41ed154be2a1",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Hyundai Creta 2017/file_00000000b4fc820eb2c06f0841075518.webp",
+        "alt": "file_00000000b4fc820eb2c06f0841075518",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Hyundai Creta 2017/file_00000000ca14820eb92331f88141628d.webp",
+        "alt": "file_00000000ca14820eb92331f88141628d",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Hyundai Creta 2017/file_00000000d648820e95ff859787e11a29.webp",
+        "alt": "file_00000000d648820e95ff859787e11a29",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Hyundai Creta 2017/file_00000000ddd0820e95170793e6ff8eea.webp",
+        "alt": "file_00000000ddd0820e95170793e6ff8eea",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Hyundai Creta 2017/file_00000000eed0820eb7d3d1b5512d72a5.webp",
+        "alt": "file_00000000eed0820eb7d3d1b5512d72a5",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Hyundai Creta 2017/file_00000000ef64820e9c04b1be49fb42fa.webp",
+        "alt": "file_00000000ef64820e9c04b1be49fb42fa",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Hyundai Creta 2017/file_00000000f034820e92fd75847e75d10d.webp",
+        "alt": "file_00000000f034820e92fd75847e75d10d",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Hyundai Creta 2017/file_00000000fdd4820e9d2c9c44c0093ed6.webp",
+        "alt": "file_00000000fdd4820e9d2c9c44c0093ed6",
+        "isPrimary": false
+      }
+    ],
+    "image": "/autos/Hyundai Creta 2017/01_lateral.webp",
+    "id": 66
+  },
+  {
+    "slug": "ssangyong-actyon-sport-2016-automatica",
+    "brand": "SsangYong",
+    "model": "Actyon Sport",
+    "year": 2016,
+    "version": "2.0 Diésel Full",
+    "transmission": "Automática",
+    "fuel": "Diésel",
+    "kilometers": 248000,
+    "price": 7990000,
+    "state": "En venta",
+    "region": "Las Condes",
+    "description": "🚙 SsangYong Actyon Sport 2016 – 2.0 Diésel Automática TOP DE LÍNEA\n\n📍 Las Condes\n⏱️ 248.000 km\n⛽ Diésel\n\n✨ Versión tope de línea – Full equipo\n✨ Excelente funcionamiento\n\n✅ Motor 2.0 turbodiésel\n✅ Transmisión automática\n✅ Techo eléctrico\n✅ Versión tope de línea\n✅ Todas las mantenciones al día\n✅ Funcionamiento perfecto\n✅ Todos sus sistemas funcionan correctamente\n✅ Detalles estéticos propios del uso\n✅ Excelente capacidad de carga\n✅ Ideal para trabajo y uso diario\n\n🧾 Camioneta en muy buen estado de funcionamiento, con todas sus mantenciones al día. Presenta detalles estéticos propios del uso, pero mecánicamente funciona todo perfecto.\n\n🚙 Una excelente alternativa para quienes buscan una pick-up automática, full equipo y lista para trabajar.\n\n📲 Escríbeme por mensaje o WhatsApp para coordinar visita o solicitar más fotos.\n\n💰 CONSULTE POR FINANCIAMIENTO AUTOMOTRIZ\n🚗 RECIBO VEHÍCULO DE MENOR VALOR EN PARTE DE PAGO",
+    "sunroof": true,
+    "images": [
+      {
+        "url": "/autos/Sangyong Sport 2016/01_lateral.webp",
+        "alt": "lateral",
+        "isPrimary": true
+      },
+      {
+        "url": "/autos/Sangyong Sport 2016/file_000000000228820eacbda9338fd66b76.webp",
+        "alt": "file_000000000228820eacbda9338fd66b76",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Sangyong Sport 2016/file_00000000290c820ea57808d12640414f.webp",
+        "alt": "file_00000000290c820ea57808d12640414f",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Sangyong Sport 2016/file_000000003318820ebc976fa8a8b62b0d.webp",
+        "alt": "file_000000003318820ebc976fa8a8b62b0d",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Sangyong Sport 2016/file_00000000626c820e8198d12ba52cbe7a.webp",
+        "alt": "file_00000000626c820e8198d12ba52cbe7a",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Sangyong Sport 2016/file_000000006e9c820e9cedbe19610ff575.webp",
+        "alt": "file_000000006e9c820e9cedbe19610ff575",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Sangyong Sport 2016/file_000000007460820eac426260897e605c.webp",
+        "alt": "file_000000007460820eac426260897e605c",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Sangyong Sport 2016/file_00000000a778820e8cd27ca91c6cc0be.webp",
+        "alt": "file_00000000a778820e8cd27ca91c6cc0be",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Sangyong Sport 2016/file_00000000a9dc820e8e2bd7c289523b62.webp",
+        "alt": "file_00000000a9dc820e8e2bd7c289523b62",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Sangyong Sport 2016/file_00000000aa7c820e8f5df44834147d6d.webp",
+        "alt": "file_00000000aa7c820e8f5df44834147d6d",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Sangyong Sport 2016/file_00000000c9f8820eaee146c6b3f218eb.webp",
+        "alt": "file_00000000c9f8820eaee146c6b3f218eb",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Sangyong Sport 2016/file_00000000d960820ea27e6afb6a8c4ec3.webp",
+        "alt": "file_00000000d960820ea27e6afb6a8c4ec3",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Sangyong Sport 2016/file_00000000f20c820ebbf87c1dd3195d92.webp",
+        "alt": "file_00000000f20c820ebbf87c1dd3195d92",
+        "isPrimary": false
+      },
+      {
+        "url": "/autos/Sangyong Sport 2016/file_00000000f774820ea5bdb96525872da7.webp",
+        "alt": "file_00000000f774820ea5bdb96525872da7",
+        "isPrimary": false
+      }
+    ],
+    "image": "/autos/Sangyong Sport 2016/01_lateral.webp",
+    "id": 67
   }
 ]

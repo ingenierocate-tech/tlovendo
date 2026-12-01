@@ -37,6 +37,9 @@ const SLUG_CATEGORY_OVERRIDES: Record<string, string> = {
   'nissan-navara-se-2023': 'camioneta',
   'porsche-boxster-2013': 'coupe',
   'porsche-cayman-s-981-2016': 'coupe',
+  'peugeot-3008-diesel-2022': 'suv',
+  'hyundai-creta-2017': 'suv',
+  'ssangyong-actyon-sport-2016-automatica': 'camioneta',
 };
 
 const MODEL_KEYWORDS: Record<string, string> = {
