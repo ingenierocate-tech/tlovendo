@@ -2657,79 +2657,6 @@
     "id": 58
   },
   {
-    "slug": "nissan-navara-se-2023",
-    "brand": "Nissan",
-    "model": "Navara",
-    "year": 2023,
-    "version": "SE 4x4",
-    "transmission": "Manual",
-    "fuel": "Diésel",
-    "kilometers": 62000,
-    "price": 24990000,
-    "state": "En venta",
-    "region": "Las Condes",
-    "description": "✅ SE 4x4 diésel · mecánica · tope de línea\n✅ 62.000 km · impecable estado\n✅ Nunca chocada · nunca cargada\n✅ Lona retráctil y cubre pickup\n✅ Ideal para trabajo y uso personal",
-    "images": [
-      {
-        "url": "/autos/Nissan Navara SE 2023/01_lateral.webp",
-        "alt": "lateral",
-        "isPrimary": true
-      },
-      {
-        "url": "/autos/Nissan Navara SE 2023/file_0000000005c0820ea8e94b7027059499.webp",
-        "alt": "file_0000000005c0820ea8e94b7027059499",
-        "isPrimary": false
-      },
-      {
-        "url": "/autos/Nissan Navara SE 2023/file_000000002df0820ebfd78e4c7ce6dcbe.webp",
-        "alt": "file_000000002df0820ebfd78e4c7ce6dcbe",
-        "isPrimary": false
-      },
-      {
-        "url": "/autos/Nissan Navara SE 2023/file_000000003e50820e97e7211351447381.webp",
-        "alt": "file_000000003e50820e97e7211351447381",
-        "isPrimary": false
-      },
-      {
-        "url": "/autos/Nissan Navara SE 2023/file_0000000065b0820e94f7a5896ba49591.webp",
-        "alt": "file_0000000065b0820e94f7a5896ba49591",
-        "isPrimary": false
-      },
-      {
-        "url": "/autos/Nissan Navara SE 2023/file_000000006ca0820e9f39523225a30a02.webp",
-        "alt": "file_000000006ca0820e9f39523225a30a02",
-        "isPrimary": false
-      },
-      {
-        "url": "/autos/Nissan Navara SE 2023/file_000000007e40820e9af4852d5bb33feb.webp",
-        "alt": "file_000000007e40820e9af4852d5bb33feb",
-        "isPrimary": false
-      },
-      {
-        "url": "/autos/Nissan Navara SE 2023/file_00000000a40c820eac48733bceadf8f0.webp",
-        "alt": "file_00000000a40c820eac48733bceadf8f0",
-        "isPrimary": false
-      },
-      {
-        "url": "/autos/Nissan Navara SE 2023/file_00000000b240820e8d6c022cb2b45a7d.webp",
-        "alt": "file_00000000b240820e8d6c022cb2b45a7d",
-        "isPrimary": false
-      },
-      {
-        "url": "/autos/Nissan Navara SE 2023/file_00000000b5f0820ea6632a1065ad8977.webp",
-        "alt": "file_00000000b5f0820ea6632a1065ad8977",
-        "isPrimary": false
-      },
-      {
-        "url": "/autos/Nissan Navara SE 2023/file_00000000b7b4820e89e2cf789611fe53.webp",
-        "alt": "file_00000000b7b4820e89e2cf789611fe53",
-        "isPrimary": false
-      }
-    ],
-    "image": "/autos/Nissan Navara SE 2023/01_lateral.webp",
-    "id": 59
-  },
-  {
     "slug": "porsche-boxster-2013",
     "brand": "Porsche",
     "model": "Boxster",
@@ -2754,7 +2681,7 @@
       }
     ],
     "image": "/autos/Porsche Boxter 2013/01_lateral.webp",
-    "id": 60,
+    "id": 59,
     "soldAt": "2026-11-17"
   },
   {
@@ -2856,7 +2783,7 @@
       }
     ],
     "image": "/autos/Porsche Cayman S 981 2016/01_lateral.webp",
-    "id": 61
+    "id": 60
   },
   {
     "slug": "nissan-x-trail-2016-7-pasajeros",
@@ -2951,7 +2878,7 @@
       }
     ],
     "image": "/autos/Nissan X-trail 2016/01_lateral.webp",
-    "id": 62
+    "id": 61
   },
   {
     "slug": "chevrolet-silverado-high-country-2022",
@@ -3066,7 +2993,7 @@
       }
     ],
     "image": "/autos/Chevrolet Silverado 2022/01_lateral.webp",
-    "id": 63
+    "id": 62
   },
   {
     "slug": "nissan-np300-2020",
@@ -3133,7 +3060,7 @@
       }
     ],
     "image": "/autos/Nissan NP300 2020/01_lateral.webp",
-    "id": 64
+    "id": 63
   },
   {
     "slug": "peugeot-3008-diesel-2022",
@@ -3224,7 +3151,7 @@
       }
     ],
     "image": "/autos/Peugeot 3008 Diesel 2022/01_lateral.webp",
-    "id": 65
+    "id": 64
   },
   {
     "slug": "hyundai-creta-2017",
@@ -3311,7 +3238,7 @@
       }
     ],
     "image": "/autos/Hyundai Creta 2017/01_lateral.webp",
-    "id": 66
+    "id": 65
   },
   {
     "slug": "ssangyong-actyon-sport-2016-automatica",
@@ -3400,6 +3327,6 @@
       }
     ],
     "image": "/autos/Sangyong Sport 2016/01_lateral.webp",
-    "id": 67
+    "id": 66
   }
 ]

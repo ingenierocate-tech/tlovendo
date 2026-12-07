@@ -34,7 +34,6 @@ const SLUG_CATEGORY_OVERRIDES: Record<string, string> = {
   'honda-hr-v-lx-2019': 'suv',
   'peugeot-3008-diesel-2021': 'suv',
   'ssangyong-actyon-sport-2016': 'camioneta',
-  'nissan-navara-se-2023': 'camioneta',
   'porsche-boxster-2013': 'coupe',
   'porsche-cayman-s-981-2016': 'coupe',
   'peugeot-3008-diesel-2022': 'suv',

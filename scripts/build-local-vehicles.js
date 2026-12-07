@@ -319,7 +319,6 @@ const slugToFolderMapping = {
   'honda-hr-v-lx-2019': 'Honda HR-V LX 2019',
   'peugeot-3008-diesel-2021': 'Peugeot 3008 Diesel 2021',
   'ssangyong-actyon-sport-2016': 'Ssangyong Actyon sport 2016',
-  'nissan-navara-se-2023': 'Nissan Navara SE 2023',
   'porsche-boxster-2013': 'Porsche Boxter 2013',
   'porsche-cayman-s-981-2016': 'Porsche Cayman S 981 2016',
   'audi-a6-2018-luxury': 'Audi A6 2018',
@@ -540,7 +539,6 @@ const folderToSlugMapping = {
   'Honda HR-V LX 2019': 'honda-hr-v-lx-2019',
   'Peugeot 3008 Diesel 2021': 'peugeot-3008-diesel-2021',
   'Ssangyong Actyon sport 2016': 'ssangyong-actyon-sport-2016',
-  'Nissan Navara SE 2023': 'nissan-navara-se-2023',
   'Porsche Boxter 2013': 'porsche-boxster-2013',
   'Porsche Cayman S 981 2016': 'porsche-cayman-s-981-2016',
   'Audi A6 2018': 'audi-a6-2018-luxury',
@@ -1419,11 +1417,6 @@ Consulte por financiamiento automotriz, recibimos vehículo de menor valor.`,
 ✅ Neumáticos seminuevos · cubre pickup instalado
 ✅ Funcionando perfecto · detalles estéticos de uso
 ✅ Pérdida asimilada informada con transparencia` },
-      { slug: 'nissan-navara-se-2023', brand: 'Nissan', model: 'Navara', year: 2023, version: 'SE 4x4', transmission: 'Manual', fuel: 'Diésel', kilometers: 62000, price: 24990000, state: 'En venta', region: 'Las Condes', description: `✅ SE 4x4 diésel · mecánica · tope de línea
-✅ 62.000 km · impecable estado
-✅ Nunca chocada · nunca cargada
-✅ Lona retráctil y cubre pickup
-✅ Ideal para trabajo y uso personal` },
       { slug: 'porsche-boxster-2013', brand: 'Porsche', model: 'Boxster', year: 2013, version: 'Cabriolet', transmission: 'Automática', fuel: 'Bencina', kilometers: 65000, price: 37890000, owners: 2, state: 'Vendido', region: 'Las Condes', description: `🚗 Porsche Boxster 2013 – Deportivo Cabriolet
 
 📍 Las Condes
